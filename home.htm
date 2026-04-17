@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H.Z</title>
+    <style>
+        body{
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.brand{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.tagline{
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.containers{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 250px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background: #f9f9f9;
+    position: relative;
+    text-align: center;
+}
+
+img{
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.badge{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: red;
+    color: white;
+    padding: 5px;
+    font-size: 12px;
+    border-radius: 5px;
+}
+
+.price{
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.btn{
+    background: black;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn:hover{
+    background: #333;
+}
+
+.text{
+    border: 2px solid #968b8bf0;
+    border-radius: 10px;
+    font-style: italic;
+    padding: 5px;
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 class="brand">Zozx Shop</h1>
+    <p class="tagline">Nice clothes with great prices</p>
+</header>
+
+<main class="containers">
+
+    <!-- card 1 -->
+    <article style="text-align: left;" class="card">
+        <span class="badge">NEW</span>
+        <img src="data:image/webp;base64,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" alt="">
+        <h3>Cotton T-shirt</h3>
+        <p class="text">A T-shirt is comfortable and easy to wear every day. It comes in many colors and styles.</p>
+        <p class="price">$14.00</p>
+        <button class="btn">Add to Cart</button>
+    </article>
+
+
+    <!-- card 2 -->
+    <article style="text-align: center;" class="card">
+        <span class="badge">NEW</span>
+        <img src="https://image.made-in-china.com/202f0j00OmFlQzjJchkd/Wholesale-Men-s-Outdoor-Softshell-Jacket-Windproof-Breathable-4-Way-Stretch-Hiking-Coat-Jactet.webp" alt="">
+        <h3>Jakect</h3>
+        <p class="text">A jacket keeps you warm and adds style to your outfit. It is perfect for cold weather.</p>
+        <p class="price">$23.00</p>
+        <button class="btn">Add to Cart</button>
+    </article>
+
+
+    <!-- card 3 -->
+    <article style="text-align: right;" class="card">
+        <span class="badge">NEW</span>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUwhc5iD2O37fRLyjhNEhvMJ-ueeXEvx65fw&s" alt="">
+        <h3>pantallon</h3>
+        <p class="text">Pants are comfortable and good for daily use. They match well with T-shirts and jackets.</p>
+        <p class="price">$25.00</p>
+        <button class="btn">Add to Cart</button>
+    </article>
+</main>
+
+</body>
+</html>
